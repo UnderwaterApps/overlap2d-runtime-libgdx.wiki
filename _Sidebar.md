@@ -2,7 +2,7 @@
   * [[Getting Started]]
   * [[Runtime Architecture]]
     * [[Architecture Overview]]
-    * [[Entity Component System]]
+    * [[Ashley ECS]]
     * [[Scene2D Support]]
   * [[Navigating Items]]
   * [[Custom Variables]]
