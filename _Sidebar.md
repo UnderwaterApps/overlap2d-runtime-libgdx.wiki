@@ -4,6 +4,7 @@
     * [[Architecture Overview]]
     * [[Ashley ECS]]
     * [[Scene2D Support]]
+  * [[Resource Management]]
   * [[Navigating Items]]
   * [[Custom Variables]]
   * [[Tween Actions]]
