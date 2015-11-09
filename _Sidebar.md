@@ -5,6 +5,7 @@
     * [[Scene2D Support]]
   * [[Resource Management]]
   * [[Navigating Items]]
+  * [[ItemWrapper]]
   * [[Custom Variables]]
   * [[Tween Actions]]
   * [[Physics]]
