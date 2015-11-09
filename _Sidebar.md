@@ -1,6 +1,6 @@
 * [[Introduction|Home]]
   * [[Getting Started]]
-  * [[Runtime Architecture]]
+  * [Runtime Architecture]
     * [[Architecture Overview]]
     * [[Ashley ECS]]
     * [[Scene2D Support]]
