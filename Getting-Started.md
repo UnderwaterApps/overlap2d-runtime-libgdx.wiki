@@ -3,7 +3,7 @@
 This guide assumes that you already have experience with making a simple HelloWorld application using libGDX,
 if not, check out [libGDX Documentation]https://libgdx.badlogicgames.com/documentation.html), and then come back here.
 
-If you are using libGDX setup app, then you can add this runtime by ticking it's cehckbox in third party extensions, which will add an appropriate gradle line. If not then you can add it by hand to build.gralde file yourself.
+If you are using libGDX setup app, then you can add this runtime by ticking it's checkbox in third party extensions, which will add an appropriate gradle line. If not then you can add it by hand to build.gralde file yourself.
 
 ```
 $ compile "com.underwaterapps.overlap2druntime:overlap2d-runtime-libgdx:0.1.2-SNAPSHOT
